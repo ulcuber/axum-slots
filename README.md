@@ -14,6 +14,13 @@ It will serve on `http://localhost:8081` this routes:
 
 - `/slots/availability`
 
+# Dev
+
+```toml
+[dependencies]
+laravel-passport-introspection = { path = "../laravel-passport-introspection" }
+```
+
 # Cache tuning
 
 ```bash

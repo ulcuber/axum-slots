@@ -1055,8 +1055,8 @@ dependencies = [
 
 [[package]]
 name = "laravel-passport-introspection"
-version = "0.1.0"
-source = "git+https://github.com/ulcuber/laravel-passport-introspection?tag=v0.1.0#db786b28296c16f9378892138bb0d2f7c7036dc3"
+version = "0.2.0"
+source = "git+https://github.com/ulcuber/laravel-passport-introspection?tag=v0.2.0#ba10ec3a1ae32d7709c3e2f66368995647bee3ed"
 dependencies = [
  "anyhow",
  "async-trait",
